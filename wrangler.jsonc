@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers settings. The Vercel version uses vercel.json and ignores this file.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rezen-mcp-unofficial",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-06-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true }
+}

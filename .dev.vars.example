@@ -1,0 +1,5 @@
+# Cloudflare asks for these two when you click "Deploy to Cloudflare". Never commit real values.
+# Your reZEN API key: reZEN > three-dot menu by your profile > Security Settings > Generate Key.
+REZEN_API_KEY=
+# A password you make up (12+ characters). You type it when you connect the connector in your AI app.
+CONNECTOR_PASSWORD=

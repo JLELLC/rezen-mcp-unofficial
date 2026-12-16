@@ -1,0 +1,43 @@
+{
+  "name": "rezen-mcp-unofficial",
+  "version": "0.2.0",
+  "private": true,
+  "description": "reZEN MCP Unofficial. Not an official Real Brokerage product. An independent MCP connector for the reZEN API that you host yourself on Cloudflare Workers or Vercel.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "deploy": "wrangler deploy",
+    "dev:cloudflare": "wrangler dev"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "jose": "6.3.1",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@vercel/node": "5.10.2",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "wrangler": "^4.175.0"
+  },
+  "cloudflare": {
+    "label": "reZEN MCP Unofficial",
+    "products": [
+      "Workers"
+    ],
+    "bindings": {
+      "REZEN_API_KEY": {
+        "description": "Your reZEN API key. In reZEN: three-dot menu by your profile > **Security Settings** > **Generate Key**. Set every permission to its highest level."
+      },
+      "CONNECTOR_PASSWORD": {
+        "description": "A new password you make up, **12 characters or more**. It is not your reZEN password. You type it when you connect your AI app."
+      }
+    }
+  }
+}
