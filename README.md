@@ -6,6 +6,8 @@
 > **This is not an official Real Brokerage product. It is an independent, unofficial tool and is not affiliated with, endorsed by or supported by Real Brokerage (The Real Brokerage Inc.) or reZEN. Use at your own risk.**
 >
 > It was built by a Real agent for other Real agents. It uses the same reZEN API key that Real lets every agent create in reZEN. Real does not offer support for it.
+>
+> **Your key, your account, your business only.** You must accept Real's API License Agreement when you create your reZEN API key. Use this tool only with your own key, for your own account and your own business. Never share your key. Real can change or end API access at any time.
 
 A small connector that lets Claude look up your Real Brokerage reZEN account: your deals, listings, checklists, cap and downline network. It can reach everything your reZEN API key can reach. **You decide what it may do in your AI app's own connector settings**, one tool at a time. The few tools that touch payouts or account access also ask for your approval every single time they're used. Any Real agent can run their own copy with their own key: nothing in the code is tied to one agent, team or office. You host your own copy, free, on your own Cloudflare (or Vercel) account, with your own reZEN API key. Nobody else ever holds your key.
 
@@ -172,7 +174,7 @@ Real doesn't publish these request formats outside reZEN. The read tools that sh
 
 No coding. You need a Real Brokerage reZEN login, a free Cloudflare account, a free GitHub account, and Claude (or another AI app that takes custom MCP connectors).
 
-1. **Make a reZEN API key.** In reZEN, open the three-dot menu next to your profile at the bottom right, choose **Security Settings**, then **+ Generate Key**. Name it "Claude". Tick every permission it offers (you choose what the AI may actually do later, inside Claude). Copy the key and keep the tab open.
+1. **Make a reZEN API key.** Read and accept Real's API License Agreement when reZEN shows it. In reZEN, open the three-dot menu next to your profile at the bottom right, choose **Security Settings**, then **+ Generate Key**. Name it "Claude". Tick every permission it offers (you choose what the AI may actually do later, inside Claude). Copy the key and keep the tab open.
 2. **Make up a connector password.** At least 12 characters. It isn't your reZEN password. You type it once when you connect Claude, and again whenever you approve a risky action. Save it in your password manager.
 3. **Click Deploy.**
 

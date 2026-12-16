@@ -11,3 +11,10 @@ used here only to say what this software connects to.
 This software is provided "as is", with no warranty of any kind. See LICENSE.
 You are responsible for everything it does in your reZEN account, including
 any change an AI assistant makes through it.
+
+Use of the reZEN API is governed by Real's API License Agreement, which each
+agent accepts when creating an API key. Use this software only with your own
+key, for your own account and your own business. Do not share keys. Real can
+change or end API access at any time.
+
+This repository contains no copy of Real's API documentation.
